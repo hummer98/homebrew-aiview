@@ -1,6 +1,6 @@
 cask "aiview" do
-  version "0.11.2"
-  sha256 "36cf8fc08e1d4fb5087de8b01831746d87ace4ebad1c36e317911ac89f32a15a"
+  version "0.11.3"
+  sha256 "95d02b8cfeeb15d63ce25d74fe8199fc0092592c91af15ceea00010f2dc222ee"
 
   url "https://github.com/hummer98/AIview/releases/download/v#{version}/AIview-#{version}.zip"
   name "AIview"
